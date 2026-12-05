@@ -28,42 +28,38 @@ document.addEventListener("DOMContentLoaded", function () {
     // ======================================
 
     const map = L.map("map", {
-        center: [35.10, 33.35],
-        zoom: 9,
-        minZoom: 5,
-        maxZoom: 20,
-        scrollWheelZoom: false,
-        zoomControl: true
-    });
+    center: [35.10, 33.35],
+    zoom: 9,
+    minZoom: 5,
+    maxZoom: 18,
+    scrollWheelZoom: false,
+    zoomControl: true
+});
 
 
-    // ======================================
-    // 3. STADIA ALIDADE SMOOTH BASEMAP
-    // ======================================
+    
 
-    const Stadia_AlidadeSmooth = L.tileLayer(
-        "https://tiles.stadiamaps.com/tiles/alidade_smooth/{z}/{x}/{y}{r}.{ext}",
-        {
-            minZoom: 0,
-            maxZoom: 20,
+   // ======================================
+// 3. OPENSTREETMAP DE BASEMAP
+// ======================================
 
-            attribution:
-                '&copy; <a href="https://www.stadiamaps.com/" target="_blank">Stadia Maps</a> ' +
-                '&copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> ' +
-                '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> contributors',
+const OpenStreetMap_DE = L.tileLayer(
+    "https://tile.openstreetmap.de/{z}/{x}/{y}.png",
+    {
+        maxZoom: 18,
 
-            ext: "png"
-        }
-    );
+        attribution:
+            '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> contributors'
+    }
+);
 
-    Stadia_AlidadeSmooth.addTo(map);
+OpenStreetMap_DE.addTo(map);
 
-    L.control.scale({
-        position: "bottomright",
-        imperial: false,
-        metric: true
-    }).addTo(map);
-
+L.control.scale({
+    position: "bottomright",
+    imperial: false,
+    metric: true
+}).addTo(map);
 
     // ======================================
     // 4. CREATE MAP LAYERS
