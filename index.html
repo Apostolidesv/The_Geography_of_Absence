@@ -1,0 +1,926 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Geography of Absence | Cyprus 1974</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Cabin:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Leaflet -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div id="progress"></div>
+
+    <!-- ===================================
+         SECTION 1: INTRODUCTION
+         =================================== -->
+
+    <header id="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">CYPRUS | 1974</p>
+
+            <h1>The Geography<br>of Absence</h1>
+
+            <div class="gold-line"></div>
+
+            <p class="subtitle">
+                Remembering the missing people of Cyprus
+            </p>
+
+            <p class="author">
+                An interactive story by Vicky Apostolides
+            </p>
+
+            <a class="scroll-button" href="#introduction">
+                Scroll to explore<br>↓
+            </a>
+
+        </div>
+
+        <a class="hero-credit"
+           href="https://www.theguardian.com/world/2014/jul/06/turkish-invasion-divided-cyprus-40-years-on-eyewitness-greek-cypriot-family"
+           target="_blank" rel="noopener">
+            Photograph source: The Guardian
+        </a>
+
+    </header>
+
+
+    <section class="narrative" id="introduction">
+
+        <p class="eyebrow">An island of memories</p>
+
+        <h2>A village is more than a point on a map.</h2>
+
+        <p>
+            It is a collection of homes, memories,
+            traditions, and generations of people
+            who once belonged to a place.
+        </p>
+
+        <p>
+            When war forces those people to leave,
+            the buildings may remain, but the lives
+            once lived within them are forever changed.
+        </p>
+
+        <p>
+            This is a story about Cyprus, the events
+            of 1974, and the people whose absence
+            continues to shape the island today.
+        </p>
+
+    </section>
+
+
+    <!-- ===================================
+         SECTION 2: HISTORICAL CONTEXT
+         =================================== -->
+
+    <section class="photo-section invasion-photo">
+
+        <div class="photo-overlay">
+
+            <p class="eyebrow">Chapter I</p>
+
+            <h2>The summer of 1974</h2>
+
+            <p>20 July 1974</p>
+
+            <a class="photo-credit"
+               href="https://www.theguardian.com/world/2014/jul/06/turkish-invasion-divided-cyprus-40-years-on-eyewitness-greek-cypriot-family"
+               target="_blank" rel="noopener">
+                Photograph source: The Guardian
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="narrative">
+
+        <h2>An island divided</h2>
+
+        <p>
+            Before 1974, Cyprus had already experienced
+            years of intercommunal violence, political
+            instability, and displacement.
+        </p>
+
+        <p>
+            In July 1974, a coup backed by the Greek
+            military junta sought to overthrow the
+            Cypriot government. Turkey subsequently
+            launched a military invasion of the island.
+        </p>
+
+        <p>
+            The conflict and subsequent division of
+            Cyprus uprooted communities, separated
+            families, and left many people dead or missing.
+        </p>
+
+        <p>
+            Greek Cypriots and Turkish Cypriots experienced
+            loss and displacement. Their histories should
+            not be erased or placed in competition with
+            one another.
+        </p>
+
+    </section>
+
+
+    <!-- ===================================
+         SECTION 3: PERSONAL STORY
+         =================================== -->
+
+    <section class="photo-section family-photo">
+
+        <div class="photo-overlay">
+
+            <p class="eyebrow">Chapter II</p>
+
+            <h2>The people left behind</h2>
+
+            <a class="photo-credit"
+               href="https://www.unhcr.org/spotlight/2022/06/iconic-refugee-photos-colourized/"
+               target="_blank" rel="noopener">
+                Photograph source: UNHCR
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="narrative">
+
+        <h2>My family's story</h2>
+
+        <p>
+            In 1974, my father was a young boy living
+            in Kythrea, a village in northern Cyprus.
+        </p>
+
+        <p>
+            When Turkish forces advanced into the area,
+            he and his family attempted to escape the
+            violence. The experiences of that summer
+            would remain with them for the rest of
+            their lives.
+        </p>
+
+        <p>
+            My family's story is only one among thousands.
+            For many families, the uncertainty surrounding
+            the fate of their loved ones has never ended.
+        </p>
+
+        <p class="source-note">
+            Source: Apostolides family testimony.
+            Historical photographs provide context and
+            do not depict the author's family.
+        </p>
+
+    </section>
+
+
+    <!-- ===================================
+         SECTION 4: MISSING PERSONS
+         =================================== -->
+
+    <section class="statistics-section">
+
+        <p class="eyebrow">Beyond the numbers</p>
+
+        <h2>People, not statistics</h2>
+
+        <div class="statistics-grid">
+
+            <div class="stat">
+                <span class="number">2,002</span>
+                <p>People on the CMP's missing persons list</p>
+            </div>
+
+            <div class="stat">
+                <span class="number">1,510</span>
+                <p>Greek Cypriots</p>
+            </div>
+
+            <div class="stat">
+                <span class="number">492</span>
+                <p>Turkish Cypriots</p>
+            </div>
+
+        </div>
+
+        <p class="source-note">
+            Source: Committee on Missing Persons in Cyprus.
+            These figures include disappearances associated
+            with the events of 1963–1964 and 1974.
+        </p>
+
+    </section>
+
+
+    <!-- ===================================
+         SECTION 5: SCROLLING MAP
+         =================================== -->
+
+    <section id="map-story">
+
+        <div class="sticky-map">
+
+            <div id="map"></div>
+
+            <div class="map-heading">
+
+                <p class="eyebrow">Mapping memory</p>
+
+                <h3 id="map-title">
+                    The island of Cyprus
+                </h3>
+
+            </div>
+
+            <div id="legend"></div>
+
+            <button id="reset-map" type="button">
+                Reset map view
+            </button>
+
+        </div>
+
+
+        <div class="scroll-content">
+
+            <!-- SCENE 1 -->
+
+            <article class="step" data-scene="overview">
+
+                <div class="story-card">
+
+                    <p class="eyebrow">Chapter III</p>
+
+                    <h2>The island of Cyprus</h2>
+
+                    <p>
+                        Located in the eastern Mediterranean,
+                        Cyprus is home to communities whose
+                        histories are deeply connected to
+                        its landscape.
+                    </p>
+
+                    <p>
+                        Scroll to explore the geography
+                        of these experiences.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- SCENE 2 -->
+
+            <article class="step" data-scene="kythrea">
+
+                <div class="story-card">
+
+                    <p class="eyebrow">A personal geography</p>
+
+                    <h2>Kythrea</h2>
+
+                    <p>
+                        Situated northeast of Nicosia,
+                        Kythrea was the home of my father
+                        and his family.
+                    </p>
+
+                    <p>
+                        For my family, this village represents
+                        more than a geographic location.
+                        It represents a home and a childhood
+                        interrupted by conflict.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- SCENE 3 -->
+
+            <article class="step" data-scene="villages">
+
+                <div class="story-card">
+
+                    <p class="eyebrow">Chapter IV</p>
+
+                    <h2>Where they called home</h2>
+
+                    <p>
+                        Before they became missing persons,
+                        they were parents, children, siblings,
+                        friends and neighbors.
+                    </p>
+
+                    <div class="sample-summary">
+
+                        <span id="sample-count">400</span>
+                        <p>Collected missing persons records</p>
+
+                        <span id="community-count">16</span>
+                        <p>Communities represented</p>
+
+                    </div>
+
+                    <p>
+                        Larger circles represent more
+                        collected records associated with
+                        each community.
+                    </p>
+
+                    <label for="village-filter"
+                           class="filter-label">
+                        Explore identification status
+                    </label>
+
+                    <select id="village-filter">
+
+                        <option value="missing_count">
+                            All collected records
+                        </option>
+
+                        <option value="identified_count">
+                            Identified
+                        </option>
+
+                        <option value="not_identified_count">
+                            Not marked as identified
+                        </option>
+
+                    </select>
+
+                    <p id="village-summary"
+                       class="source-note"
+                       aria-live="polite">
+                    </p>
+
+                    <p class="interaction-hint">
+                        Click a circle to explore its community.
+                    </p>
+
+                    <p class="source-note">
+                        This manually compiled dataset represents
+                        selected communities, not a complete
+                        or representative census of Cyprus.
+                        Coordinates represent approximate
+                        community locations.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- SCENE 4 -->
+
+            <!-- ====================================== -->
+<!-- WHERE THEY DISAPPEARED -->
+<!-- ====================================== -->
+
+<section class="step" data-scene="disappearances">
+
+    <div class="story-card">
+
+        <p class="eyebrow">
+            The Geography of Absence
+        </p>
+
+        <h2>Where They Disappeared</h2>
+
+        <p>
+            The places people called home were not
+            always the places where their disappearances
+            were recorded.
+        </p>
+
+        <p>
+            The catalogue documents individuals
+            associated with villages, urban neighborhoods,
+            police stations, detention facilities,
+            and other locations across Cyprus.
+        </p>
+
+        <p>
+            The gold circles represent the number
+            of individuals associated with each
+            recorded arrest or disappearance area.
+            Larger circles represent more individuals.
+        </p>
+
+        <div class="sample-summary">
+
+            <span id="disappearance-count">—</span>
+
+            <p>
+                Individuals geographically represented
+            </p>
+
+            <span id="disappearance-coverage">—</span>
+
+            <p>
+                Geographic coverage of the sample
+            </p>
+
+        </div>
+
+        <p
+            id="disappearance-summary"
+            class="map-note">
+
+            Loading disappearance data...
+
+        </p>
+
+        <p class="map-note">
+
+            Locations have been consolidated into
+            broader geographic areas. The points
+            do not represent exact disappearance sites.
+
+        </p>
+
+        <p class="map-note">
+
+            Select a circle to explore its records.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ====================================== -->
+<!-- BEYOND THE ISLAND -->
+<!-- ====================================== -->
+
+<section class="step" data-scene="turkey">
+
+    <div class="story-card">
+
+        <p class="eyebrow">
+            Beyond Cyprus
+        </p>
+
+        <h2>Beyond the Island</h2>
+
+        <p>
+            Not every recorded disappearance
+            location was on Cyprus itself.
+        </p>
+
+        <p>
+            Within this sample of 400 individuals,
+            ten records identify detention locations
+            in Turkey.
+        </p>
+
+        <div class="sample-summary">
+
+            <span>6</span>
+
+            <p>
+                Individuals associated with
+                Adana prisons
+            </p>
+
+            <span>3</span>
+
+            <p>
+                Individuals associated with
+                Amasya prisons
+            </p>
+
+            <span>1</span>
+
+            <p>
+                Unresolved detention location
+                in Turkey
+            </p>
+
+        </div>
+
+        <p>
+            These records reveal that the geography
+            of disappearance extended beyond the
+            shores of Cyprus.
+        </p>
+
+        <p class="map-note">
+
+            The mapped points represent approximate
+            city locations, rather than verified
+            historical prison buildings.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+            <!-- SCENE 5 -->
+
+            <article class="step" data-scene="today">
+
+                <div class="story-card">
+
+                    <p class="eyebrow">Chapter VI</p>
+
+                    <h2>Cyprus today</h2>
+
+                    <p>
+                        The island remains divided, with
+                        a United Nations buffer zone separating
+                        areas under different administrations.
+                    </p>
+
+                    <p>
+                        For families of missing persons,
+                        the consequences of conflict extend
+                        far beyond political boundaries.
+                    </p>
+
+                    <p class="source-note">
+                        The basemap depicts modern geography,
+                        not the political boundaries of 1974.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================
+         SECTION 6: DISPLACEMENT
+         =================================== -->
+
+    <section class="photo-section displacement-photo">
+
+        <div class="photo-overlay">
+
+            <p class="eyebrow">
+                The geography of displacement
+            </p>
+
+            <h2>What does it mean to lose a home?</h2>
+
+            <p>
+                For displaced families, the places they
+                once called home became part of a
+                landscape of memory.
+            </p>
+
+            <a class="photo-credit"
+               href="https://centreforjournalism-kent.shorthandstories.com/OnTheBorderOfWarAndPeace/index.html"
+               target="_blank" rel="noopener">
+                Photograph source: On the Border of War and Peace
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================
+         SECTION 7: DEMOGRAPHICS
+         =================================== -->
+
+    <section class="statistics-section">
+
+        <p class="eyebrow">Individual lives</p>
+
+        <h2>Who were the missing?</h2>
+
+        <p class="section-description">
+            The following demographic statistics describe
+            a separately reported group of 1,619 individuals.
+        </p>
+
+        <div class="demographic-grid">
+
+            <div class="chart-card">
+
+                <h3>Gender distribution</h3>
+
+                <div class="donut gender-donut">
+                    <div class="donut-center">
+                        <strong>1,619</strong>
+                        <span>People</span>
+                    </div>
+                </div>
+
+                <div class="chart-key">
+                    <span class="key-dot gold"></span>
+                    Men: 1,503
+                </div>
+
+                <div class="chart-key">
+                    <span class="key-dot red"></span>
+                    Women: 116
+                </div>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <h3>Age at disappearance or arrest</h3>
+
+                <div id="age-chart"></div>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <h3>Marital status</h3>
+
+                <div class="donut marital-donut">
+
+                    <div class="donut-center">
+                        <strong>1,619</strong>
+                        <span>People</span>
+                    </div>
+
+                </div>
+
+                <div class="chart-key">
+                    <span class="key-dot gold"></span>
+                    Single: 807
+                </div>
+
+                <div class="chart-key">
+                    <span class="key-dot olive"></span>
+                    Married: 802
+                </div>
+
+                <div class="chart-key">
+                    <span class="key-dot red"></span>
+                    Engaged: 10
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="source-note">
+            Source: Supplied missing persons demographic
+            statistics. Original reporting date and population
+            coverage require confirmation. These figures
+            are separate from the 400 mapped records and
+            the CMP's official list.
+        </p>
+
+    </section>
+
+
+    <!-- ===================================
+         SECTION 8: THE SEARCH CONTINUES
+         =================================== -->
+
+    <section class="statistics-section search-section">
+
+        <p class="eyebrow">Decades later</p>
+
+        <h2>The search continues</h2>
+
+        <div class="statistics-grid">
+
+            <div class="stat">
+
+                <span class="number olive-text"
+                      id="identified">—</span>
+
+                <p>Missing persons identified</p>
+
+            </div>
+
+            <div class="stat">
+
+                <span class="number red-text"
+                      id="remaining">—</span>
+
+                <p>Missing persons not yet identified</p>
+
+            </div>
+
+        </div>
+
+        <div class="cmp-bar">
+
+            <div id="cmp-identified-bar"></div>
+
+        </div>
+
+        <p id="statistics-date" class="source-note"></p>
+
+        <p>
+            Through excavation, forensic analysis,
+            and identification, the Committee on
+            Missing Persons works to provide answers
+            to families.
+        </p>
+
+        <a class="outline-button"
+           href="https://www.cmp-cyprus.org/statistics/"
+           target="_blank" rel="noopener">
+            Explore official CMP statistics
+        </a>
+
+    </section>
+
+
+    <!-- ===================================
+         SECTION 9: CONCLUSION
+         =================================== -->
+
+    <section class="closing">
+
+        <p class="eyebrow">Remembering Cyprus</p>
+
+        <h2>
+            A border is never just<br>
+            a line on a map.
+        </h2>
+
+        <div class="gold-line"></div>
+
+        <p>
+            It can represent a home someone cannot
+            return to, a family separated, or a
+            memory that has nowhere to rest.
+        </p>
+
+        <p>
+            War may redraw borders and change governments,
+            but its deepest consequences are carried by
+            ordinary people, often for generations.
+        </p>
+
+        <p class="closing-message">
+            May remembering the past help us build
+            a more peaceful future.
+        </p>
+
+    </section>
+
+
+    <!-- ===================================
+         SOURCES AND ATTRIBUTION
+         =================================== -->
+
+    <footer id="sources">
+
+        <h2>Sources &amp; Acknowledgments</h2>
+
+        <p>
+            Created by Vicky Apostolides<br>
+            Appalachian State University<br>
+            GHY 5818 | Web Mapping
+        </p>
+
+
+        <h3>Historical and geographic sources</h3>
+
+        <a href="https://www.cmp-cyprus.org/statistics/"
+           target="_blank" rel="noopener">
+            Committee on Missing Persons in Cyprus
+        </a>
+
+        <a href="https://unficyp.unmissions.org/"
+           target="_blank" rel="noopener">
+            United Nations Peacekeeping Force in Cyprus
+        </a>
+
+        <a href="https://www.openstreetmap.org/copyright"
+           target="_blank" rel="noopener">
+            OpenStreetMap
+        </a>
+
+        <a href="https://carto.com/attributions"
+           target="_blank" rel="noopener">
+            CARTO Basemaps
+        </a>
+
+
+        <h3>Historical photographs</h3>
+
+        <a href="https://www.theguardian.com/world/2014/jul/06/turkish-invasion-divided-cyprus-40-years-on-eyewitness-greek-cypriot-family"
+           target="_blank" rel="noopener">
+            Images 1 and 4 — The Guardian (2014).
+        </a>
+
+        <a href="https://www.unhcr.org/spotlight/2022/06/iconic-refugee-photos-colourized/"
+           target="_blank" rel="noopener">
+            Image 2 — UNHCR (2022).
+            Iconic refugee photos colourized.
+        </a>
+
+        <a href="https://centreforjournalism-kent.shorthandstories.com/OnTheBorderOfWarAndPeace/index.html"
+           target="_blank" rel="noopener">
+            Image 3 — Centre for Journalism,
+            University of Kent.
+            On the Border of War and Peace.
+        </a>
+
+
+        <h3>Mapped records and methodology</h3>
+
+        <a href="https://www.missing-cy.org.cy/en/catalogue"
+           target="_blank" rel="noopener">
+            Missing Persons Catalogue
+        </a>
+
+        <p>
+            The mapped dataset consists of 400 records
+            manually compiled through catalogue searches
+            for 16 selected Cypriot communities.
+        </p>
+
+        <p>
+            Records were aggregated by community of origin
+            using Python and geocoded using OpenStreetMap
+            Nominatim and manual Google Maps geocoding.
+            Some automated matches require further
+            historical verification.
+        </p>
+
+        <p>
+            Blank identification fields were classified
+            as not marked as identified. Identification
+            status may have changed since data collection.
+        </p>
+
+        <p>
+            The dataset is geographically selected and
+            does not represent a complete or random
+            sample of all missing persons in Cyprus.
+        </p>
+
+
+        <h3>Design inspiration</h3>
+
+        <p>
+            Dark Skies — Aileen Clarke, Austin Novak,
+            and Jake Steinberg.
+        </p>
+
+
+        <h3>Personal testimony</h3>
+
+        <p>Apostolides family history.</p>
+
+        <a href="#hero">Return to the beginning ↑</a>
+
+    </footer>
+
+
+    <!-- Leaflet JavaScript -->
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <!-- Custom JavaScript -->
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

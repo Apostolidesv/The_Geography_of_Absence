@@ -1,0 +1,1364 @@
+
+/* ==========================================
+   THE GEOGRAPHY OF ABSENCE
+   MAIN STYLESHEET
+   ========================================== */
+
+:root {
+
+    --background: #191e22;
+    --dark: #111619;
+    --paper: #eee4ce;
+    --gold: #c2a36b;
+    --red: #a64b43;
+    --olive: #788575;
+    --muted: #b5b1a6;
+    --border: #454c4d;
+
+}
+
+
+/* ==========================================
+   GENERAL STYLING
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background: var(--background);
+}
+
+body {
+
+    margin: 0;
+    padding: 0;
+
+    background: var(--background);
+    color: var(--paper);
+
+    font-family: "EB Garamond", Georgia, serif;
+    font-size: 21px;
+    line-height: 1.65;
+
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1, h2, h3 {
+
+    font-weight: 500;
+    line-height: 1.15;
+
+}
+
+h2 {
+    font-size: clamp(34px, 5vw, 65px);
+}
+
+a {
+    color: var(--gold);
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: var(--paper);
+}
+
+button, select {
+    font-family: "Cabin", sans-serif;
+}
+
+button {
+    cursor: pointer;
+}
+
+.eyebrow {
+
+    font-family: "Cabin", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 4px;
+    text-transform: uppercase;
+
+    color: var(--gold);
+
+    margin-bottom: 25px;
+
+}
+
+.gold-line {
+
+    width: 80px;
+    height: 2px;
+
+    background: var(--gold);
+
+    margin: 30px auto;
+
+}
+
+.source-note {
+
+    font-family: "Cabin", sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+
+    color: var(--muted);
+
+}
+
+.olive-text {
+    color: #a6b49f !important;
+}
+
+.red-text {
+    color: #d88d83 !important;
+}
+
+
+/* ==========================================
+   READING PROGRESS
+   ========================================== */
+
+#progress {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 0%;
+    height: 3px;
+
+    background: var(--gold);
+
+    z-index: 10000;
+
+}
+
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+
+#hero {
+
+    position: relative;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 70px 25px;
+
+    text-align: center;
+
+    background-image:
+        linear-gradient(
+            rgba(15, 20, 23, 0.40),
+            rgba(25, 30, 34, 0.92)
+        ),
+        url("../images/cyprus_img_4.png");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+.hero-content {
+
+    max-width: 1000px;
+    position: relative;
+    z-index: 2;
+
+}
+
+#hero h1 {
+
+    font-size: clamp(65px, 11vw, 150px);
+    font-weight: 500;
+
+    line-height: 0.95;
+
+    margin: 20px 0;
+
+    text-shadow: 0 4px 30px #111619;
+
+}
+
+.subtitle {
+
+    font-size: clamp(23px, 3vw, 36px);
+
+    font-style: italic;
+
+}
+
+.author {
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 14px;
+    letter-spacing: 2px;
+
+    color: var(--muted);
+
+}
+
+.scroll-button {
+
+    display: inline-block;
+
+    margin-top: 50px;
+
+    color: var(--paper);
+
+    font-family: "Cabin", sans-serif;
+    font-size: 13px;
+
+    letter-spacing: 2px;
+    text-decoration: none;
+
+}
+
+.hero-credit {
+
+    position: absolute;
+
+    right: 20px;
+    bottom: 20px;
+
+    font-family: "Cabin", sans-serif;
+    font-size: 11px;
+
+    color: var(--paper);
+
+}
+
+
+/* ==========================================
+   NARRATIVE SECTIONS
+   ========================================== */
+
+.narrative {
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 140px 35px;
+
+}
+
+.narrative h2 {
+
+    margin-bottom: 40px;
+
+}
+
+.narrative p {
+
+    font-size: clamp(21px, 2.4vw, 27px);
+
+    margin-bottom: 30px;
+
+}
+
+.narrative .source-note {
+
+    font-size: 13px;
+
+}
+
+
+/* ==========================================
+   HISTORICAL PHOTOGRAPHS
+   ========================================== */
+
+.photo-section {
+
+    position: relative;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 80px 8%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.invasion-photo {
+
+    background-image:
+        linear-gradient(
+            rgba(25, 30, 34, 0.05),
+            rgba(25, 30, 34, 0.90)
+        ),
+        url("../images/cyprus_img_1.png");
+
+}
+
+.family-photo {
+
+    background-image:
+        linear-gradient(
+            rgba(25, 30, 34, 0.05),
+            rgba(25, 30, 34, 0.90)
+        ),
+        url("../images/cyprus_img_2.png");
+
+}
+
+.displacement-photo {
+
+    background-image:
+        linear-gradient(
+            rgba(25, 30, 34, 0.05),
+            rgba(25, 30, 34, 0.90)
+        ),
+        url("../images/cyprus_img_3.png");
+
+}
+
+.photo-overlay {
+
+    max-width: 850px;
+
+}
+
+.photo-overlay h2 {
+
+    font-size: clamp(45px, 7vw, 95px);
+
+    margin-bottom: 20px;
+
+    text-shadow: 0 2px 15px #111619;
+
+}
+
+.photo-overlay p {
+
+    max-width: 650px;
+
+}
+
+.photo-credit {
+
+    display: inline-block;
+
+    font-family: "Cabin", sans-serif;
+    font-size: 12px;
+
+    color: var(--paper);
+
+    opacity: 0.85;
+
+}
+
+
+/* ==========================================
+   STATISTICS
+   ========================================== */
+
+.statistics-section {
+
+    padding: 130px 6%;
+
+    text-align: center;
+
+    background: var(--dark);
+
+}
+
+.statistics-section h2 {
+
+    margin-bottom: 50px;
+
+}
+
+.statistics-grid {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 50px;
+
+    max-width: 1100px;
+
+    margin: 50px auto;
+
+}
+
+.stat {
+
+    flex: 1 1 220px;
+
+    padding: 30px 15px;
+
+}
+
+.number {
+
+    display: block;
+
+    font-size: clamp(65px, 8vw, 110px);
+
+    line-height: 1;
+
+    color: var(--gold);
+
+    margin-bottom: 20px;
+
+}
+
+.stat p {
+
+    font-family: "Cabin", sans-serif;
+    font-size: 16px;
+
+}
+
+.statistics-section .source-note {
+
+    max-width: 800px;
+
+    margin: 30px auto;
+
+}
+
+.section-description {
+
+    max-width: 750px;
+
+    margin: 0 auto 50px;
+
+}
+
+
+/* ==========================================
+   SCROLLING MAP
+   ========================================== */
+
+#map-story {
+
+    position: relative;
+
+    background: var(--dark);
+
+}
+
+.sticky-map {
+
+    position: sticky;
+
+    top: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    z-index: 1;
+
+    overflow: hidden;
+
+}
+
+#map {
+
+    width: 100%;
+    height: 100%;
+
+    background: #252d30;
+
+}
+
+.scroll-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: -100vh;
+
+    pointer-events: none;
+
+}
+
+.step {
+
+    min-height: 110vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 60px 5%;
+
+}
+
+.story-card {
+
+    width: 380px;
+    max-width: 100%;
+
+    background: rgba(25, 30, 34, 0.96);
+
+    border-top: 3px solid var(--gold);
+
+    padding: 30px;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.45);
+
+    pointer-events: auto;
+
+}
+
+.story-card h2 {
+
+    font-size: 38px;
+
+    margin-bottom: 25px;
+
+}
+
+.story-card p {
+
+    font-size: 19px;
+
+    line-height: 1.55;
+
+}
+
+.story-card .eyebrow {
+
+    font-size: 11px;
+
+}
+
+.story-card .source-note {
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+.interaction-hint {
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 13px !important;
+
+    color: var(--gold);
+
+}
+
+
+/* ==========================================
+   MAP TITLE
+   ========================================== */
+
+.map-heading {
+
+    position: absolute;
+
+    top: 25px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 500;
+
+    padding: 15px 25px;
+
+    background: rgba(25, 30, 34, 0.90);
+
+    text-align: center;
+
+    pointer-events: none;
+
+}
+
+.map-heading .eyebrow {
+
+    margin-bottom: 5px;
+
+    font-size: 10px;
+
+}
+
+.map-heading h3 {
+
+    font-size: 26px;
+
+    margin: 0;
+
+}
+
+
+/* ==========================================
+   MAP LEGEND
+   ========================================== */
+
+#legend {
+
+    position: absolute;
+
+    right: 25px;
+    bottom: 45px;
+
+    z-index: 500;
+
+    width: 215px;
+
+    padding: 18px;
+
+    background: rgba(25, 30, 34, 0.96);
+
+    border: 1px solid var(--border);
+
+    color: var(--paper);
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 12px;
+
+    display: none;
+
+}
+
+#legend h4 {
+
+    margin: 0 0 10px;
+
+    color: var(--gold);
+
+    font-size: 13px;
+
+}
+
+#legend svg {
+
+    display: block;
+
+    width: 100%;
+
+}
+
+#reset-map {
+
+    position: absolute;
+
+    top: 25px;
+    right: 25px;
+
+    z-index: 500;
+
+    padding: 10px 15px;
+
+    color: var(--paper);
+
+    background: var(--background);
+
+    border: 1px solid var(--gold);
+
+    font-size: 12px;
+
+}
+
+#reset-map:hover {
+
+    background: var(--gold);
+    color: var(--dark);
+
+}
+
+
+/* ==========================================
+   COMMUNITY FILTER
+   ========================================== */
+
+.sample-summary {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px 15px;
+
+    margin: 20px 0;
+
+    padding: 18px 0;
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+
+}
+
+.sample-summary span {
+
+    font-size: 42px;
+
+    line-height: 1;
+
+    color: var(--gold);
+
+}
+
+.sample-summary p {
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 12px;
+
+    margin: 0;
+
+}
+
+.filter-label {
+
+    display: block;
+
+    color: var(--gold);
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 13px;
+
+    margin-bottom: 10px;
+
+}
+
+#village-filter {
+
+    width: 100%;
+
+    padding: 12px;
+
+    background: #20262a;
+
+    color: var(--paper);
+
+    border: 1px solid var(--gold);
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+}
+
+
+/* ==========================================
+   LEAFLET POPUPS
+   ========================================== */
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+
+    background: var(--background);
+
+    color: var(--paper);
+
+}
+
+.leaflet-popup-content-wrapper {
+
+    border: 1px solid var(--gold);
+
+    border-radius: 3px;
+
+}
+
+.leaflet-popup-content {
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+}
+
+.leaflet-popup-content h2 {
+
+    font-family: "EB Garamond", serif;
+
+    font-size: 30px;
+
+    margin-bottom: 12px;
+
+}
+
+.leaflet-popup-content p {
+
+    margin: 8px 0;
+
+}
+
+.community-popup {
+
+    min-width: 220px;
+
+}
+
+.popup-eyebrow {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--gold);
+
+}
+
+.popup-count {
+
+    font-family: "EB Garamond", serif;
+
+    font-size: 48px;
+
+    color: var(--gold);
+
+    line-height: 1;
+
+}
+
+.popup-identified {
+
+    color: #a6b49f;
+
+}
+
+.popup-unidentified {
+
+    color: #d88d83;
+
+}
+
+.identification-bar {
+
+    width: 100%;
+    height: 10px;
+
+    background: var(--red);
+
+    margin: 15px 0;
+
+    overflow: hidden;
+
+}
+
+.identified-bar {
+
+    height: 100%;
+
+    background: var(--olive);
+
+}
+
+.leaflet-tooltip {
+
+    background: var(--background);
+
+    color: var(--paper);
+
+    border: 1px solid var(--gold);
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 12px;
+
+}
+
+
+/* ==========================================
+   DEMOGRAPHIC CHARTS
+   ========================================== */
+
+.demographic-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    max-width: 1300px;
+
+    margin: 50px auto;
+
+}
+
+.chart-card {
+
+    padding: 30px 20px;
+
+    background: var(--background);
+
+    border-top: 2px solid var(--gold);
+
+    text-align: left;
+
+}
+
+.chart-card h3 {
+
+    text-align: center;
+
+    font-size: 27px;
+
+    margin-bottom: 30px;
+
+}
+
+.donut {
+
+    position: relative;
+
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+
+    margin: 30px auto;
+
+}
+
+.gender-donut {
+
+    background: conic-gradient(
+        var(--gold) 0% 92.8351%,
+        var(--red) 92.8351% 100%
+    );
+
+}
+
+.marital-donut {
+
+    background: conic-gradient(
+        var(--gold) 0% 49.8456%,
+        var(--olive) 49.8456% 99.3823%,
+        var(--red) 99.3823% 100%
+    );
+
+}
+
+.donut-center {
+
+    position: absolute;
+
+    inset: 25px;
+
+    border-radius: 50%;
+
+    background: var(--background);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+}
+
+.donut-center strong {
+
+    font-size: 36px;
+
+    font-weight: 500;
+
+}
+
+.donut-center span {
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 12px;
+
+}
+
+.chart-key {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 14px;
+
+    margin: 12px 0;
+
+}
+
+.key-dot {
+
+    display: inline-block;
+
+    width: 12px;
+    height: 12px;
+
+}
+
+.gold {
+    background: var(--gold);
+}
+
+.red {
+    background: var(--red);
+}
+
+.olive {
+    background: var(--olive);
+}
+
+.age-row {
+
+    margin: 25px 0;
+
+}
+
+.age-label {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 12px;
+
+    margin-bottom: 8px;
+
+}
+
+.age-track {
+
+    height: 14px;
+
+    background: #353c40;
+
+}
+
+.age-fill {
+
+    height: 100%;
+
+    background: var(--gold);
+
+    width: 0%;
+
+    transition: width 1.5s ease;
+
+}
+
+
+/* ==========================================
+   CMP STATISTICS
+   ========================================== */
+
+.search-section {
+
+    background: var(--background);
+
+}
+
+.cmp-bar {
+
+    max-width: 800px;
+
+    height: 20px;
+
+    margin: 30px auto;
+
+    background: var(--red);
+
+    overflow: hidden;
+
+}
+
+#cmp-identified-bar {
+
+    height: 100%;
+
+    background: var(--olive);
+
+    width: 0%;
+
+    transition: width 1.5s ease;
+
+}
+
+.outline-button {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 14px 25px;
+
+    border: 1px solid var(--gold);
+
+    color: var(--gold);
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 14px;
+
+    text-decoration: none;
+
+}
+
+.outline-button:hover {
+
+    background: var(--gold);
+
+    color: var(--dark);
+
+}
+
+
+/* ==========================================
+   CONCLUSION
+   ========================================== */
+
+.closing {
+
+    min-height: 100vh;
+
+    padding: 150px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            var(--background),
+            var(--dark)
+        );
+
+}
+
+.closing h2 {
+
+    font-size: clamp(45px, 7vw, 90px);
+
+}
+
+.closing p {
+
+    max-width: 750px;
+
+}
+
+.closing-message {
+
+    font-style: italic;
+
+    font-size: 30px;
+
+    color: var(--gold);
+
+    margin-top: 50px;
+
+}
+
+
+/* ==========================================
+   SOURCES
+   ========================================== */
+
+#sources {
+
+    padding: 100px 8%;
+
+    background: #0e1215;
+
+    font-family: "Cabin", sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+#sources h2 {
+
+    font-family: "EB Garamond", serif;
+
+    font-size: 40px;
+
+}
+
+#sources h3 {
+
+    color: var(--gold);
+
+    font-size: 18px;
+
+    margin-top: 40px;
+
+}
+
+#sources a {
+
+    display: block;
+
+    margin: 12px 0;
+
+}
+
+#sources p {
+
+    max-width: 850px;
+
+    color: var(--muted);
+
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 900px) {
+
+    .demographic-grid {
+
+        grid-template-columns: 1fr;
+
+        max-width: 550px;
+
+    }
+
+    #hero,
+    .photo-section {
+
+        background-attachment: scroll;
+
+    }
+
+    .step {
+
+        align-items: flex-end;
+
+        padding: 20px;
+
+        min-height: 125vh;
+
+    }
+
+    .story-card {
+
+        width: 100%;
+
+        max-width: 450px;
+
+        padding: 20px;
+
+    }
+
+    .story-card h2 {
+
+        font-size: 29px;
+
+    }
+
+    .story-card p {
+
+        font-size: 16px;
+
+    }
+
+    .map-heading {
+
+        top: 15px;
+
+        left: 60px;
+
+        right: 15px;
+
+        transform: none;
+
+    }
+
+    .map-heading h3 {
+
+        font-size: 20px;
+
+    }
+
+    #reset-map {
+
+        top: 100px;
+
+        right: 15px;
+
+    }
+
+    #legend {
+
+        top: 150px;
+
+        bottom: auto;
+
+        right: 15px;
+
+        width: 150px;
+
+        padding: 10px;
+
+    }
+
+    .narrative {
+
+        padding: 90px 25px;
+
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .age-fill,
+    #cmp-identified-bar {
+
+        transition: none;
+
+    }
+
+}
